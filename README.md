@@ -3,7 +3,7 @@
 **Desenvolvedor full stack · Estudante de Engenharia de Software (UVA) · Fundador da [Valtrea](https://www.valtrea.com.br)**
 
 Rio de Janeiro, Brasil. Desenvolvo produtos completos (API, site e app Android), do banco de dados ao deploy, com
-segurança, LGPD e testes automatizados. Hoje mantenho quatro produtos próprios e o site da Valtrea no ar, e na
+segurança, LGPD e testes automatizados. Hoje mantenho cinco produtos próprios e o site da Valtrea no ar, e na
 graduação construo projetos em Java, Python, C e PHP.
 
 [![Site](https://img.shields.io/badge/valtrea.com.br-55B02E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.valtrea.com.br)
@@ -26,6 +26,27 @@ dashboard · Docker, GitHub Actions, Vercel e Sentry na entrega. Código em repo
 - Deploy contínuo, monitoramento de erros, backup diário criptografado e app instalável (PWA)
 
 **[Acessar o Valtrea Finance →](https://finance.valtrea.com.br)**
+
+## Novo: Valtrea Voto
+
+Votação eletrônica para assembleias de condomínio e associação, eleições e eventos, em produção em
+**[voto.valtrea.com.br](https://voto.valtrea.com.br)**. Cada pessoa recebe login e senha e vota pelo celular, de casa
+ou na assembleia presencial, com Zoom ou Google Meet na mesma página.
+
+**Stack:** Node.js 22, Express e PostgreSQL (migrações SQL próprias) na API · React, Vite e Tailwind CSS na interface,
+com atualização ao vivo por Server-Sent Events e app instalável (PWA) · Docker, Render e Neon na entrega. Código em
+repositório privado (`valtrea-voto`).
+
+- Login e senha para cada pessoa, enviados por e-mail, WhatsApp ou cartão em PDF com QR Code
+- Voto secreto guardado separado de quem votou, com recibo, urna pública e boletim com código SHA-256; pacote de auditoria que qualquer pessoa reconta no navegador
+- Seis métodos de apuração: maioria (simples, absoluta, dois terços ou unanimidade), Borda, Schulze, voto único transferível, julgamento majoritário e orçamento participativo
+- Condução da assembleia: pauta com tempo, lista de fala com questão de ordem, propostas e emendas que viram votação e telão com quem está com a palavra
+- Quórum por fração ideal, procuração pedida pelo app, enquete de data, votação de vários dias e assembleia híbrida com credenciamento por QR Code
+- Ata com assinatura eletrônica, documentos com código na ata e acompanhamento público do que foi decidido
+- LGPD: anonimização automática no fim do prazo de guarda, pedidos dos titulares e registro das operações
+- 89 testes de integração com PostgreSQL real e teste de carga: 400 votos ao mesmo tempo registrados em cerca de 1 segundo
+
+**[Conhecer o Valtrea Voto →](https://voto.valtrea.com.br)**
 
 ## Site da Valtrea
 
@@ -72,8 +93,6 @@ publica os horários que ficaram livres e o cliente reserva com um toque, sem pa
 - Reserva segura mesmo com cliques ao mesmo tempo: trava da linha no banco e índice único (testado com concorrência)
 - Agenda do estabelecimento com cancelamento pelos dois lados, avisos por e-mail e controle de presença
 - O estabelecimento vê só o primeiro nome do cliente e o telefone, se ele quiser informar
-
-Em desenvolvimento: **Valtrea Pay**, pagamentos integrados ao Finance.
 
 O que esses projetos têm em comum:
 
@@ -146,8 +165,9 @@ e uma [calculadora com interface gráfica](https://github.com/adolfo-araujo/Calc
 
 ## O que estou fazendo agora
 
+- Levando o Valtrea Voto às primeiras assembleias de condomínios e associações
 - Validando o Finance, o Volta, o Pulso e o Agora com os primeiros usuários
-- Preparando os apps Android para a Play Store e terminando o Valtrea Pay
+- Preparando os apps Android para a Play Store
 - Atendendo empresas com sites e sistemas sob medida pela Valtrea
 - Evoluindo o painel de estatísticas do site para outros sites usarem
 
