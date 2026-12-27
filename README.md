@@ -3,7 +3,7 @@
 **Desenvolvedor full stack · Estudante de Engenharia de Software (UVA) · Fundador da [Valtrea](https://www.valtrea.com.br)**
 
 Rio de Janeiro, Brasil. Desenvolvo produtos completos (API, site e app Android), do banco de dados ao deploy, com
-segurança, LGPD e testes automatizados. Hoje mantenho cinco produtos próprios e o site da Valtrea no ar, e na
+segurança, LGPD e testes automatizados. Hoje mantenho seis produtos próprios e o site da Valtrea no ar, e na
 graduação construo projetos em Java, Python, C e PHP.
 
 [![Site](https://img.shields.io/badge/valtrea.com.br-55B02E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.valtrea.com.br)
@@ -44,9 +44,28 @@ repositório privado (`valtrea-voto`).
 - Quórum por fração ideal, procuração pedida pelo app, enquete de data, votação de vários dias e assembleia híbrida com credenciamento por QR Code
 - Ata com assinatura eletrônica, documentos com código na ata e acompanhamento público do que foi decidido
 - LGPD: anonimização automática no fim do prazo de guarda, pedidos dos titulares e registro das operações
-- 89 testes de integração com PostgreSQL real e teste de carga: 400 votos ao mesmo tempo registrados em cerca de 1 segundo
+- 95 testes de integração com PostgreSQL real e teste de carga: 400 votos ao mesmo tempo registrados em cerca de 1 segundo
 
 **[Conhecer o Valtrea Voto →](https://voto.valtrea.com.br)**
+
+## Novo: Valtrea Ata
+
+Transcrição de reuniões em áudio e vídeo e a ata pronta, em
+**[ata.valtrea.com.br](https://ata.valtrea.com.br)**. A transcrição sai em minutos, cada palavra ligada ao momento da
+gravação, e a ata é escrita a partir do texto que a pessoa conferiu.
+
+**Stack:** Node.js 22, Express e PostgreSQL na API · ffmpeg para áudio e vídeo · AssemblyAI para a transcrição e Claude
+para a ata (saída estruturada) · React, Vite e Tailwind CSS na interface · Docker, Render, Neon e Cloudflare Workers na
+entrega. Código em repositório privado (`valtrea-ata`).
+
+- Áudio ou vídeo de até 6 horas; o servidor separa o áudio e guarda só uma versão leve para a revisão
+- Revisão ligada ao áudio: clique na palavra para ouvir, palavras de baixa certeza marcadas, tempos realinhados depois de cada correção, nomes das vozes, dividir e juntar falas, procurar e substituir com glossário
+- Ata nos modelos de condomínio, associação, empresa e conselho, com os pontos a conferir e o horário de onde veio cada item; Word, PDF, SRT e VTT
+- Integrado ao Valtrea Voto: a ata usa os resultados oficiais da votação e volta para o evento
+- LGPD: base legal confirmada em cada envio, dados apagados no provedor, prazos de retenção e exclusão automática por conta
+- 32 testes com PostgreSQL real, ffmpeg e provedores simulados
+
+**[Conhecer o Valtrea Ata →](https://ata.valtrea.com.br)**
 
 ## Site da Valtrea
 
@@ -165,7 +184,7 @@ e uma [calculadora com interface gráfica](https://github.com/adolfo-araujo/Calc
 
 ## O que estou fazendo agora
 
-- Levando o Valtrea Voto às primeiras assembleias de condomínios e associações
+- Levando o Valtrea Voto e o Valtrea Ata às primeiras assembleias de condomínios e associações
 - Validando o Finance, o Volta, o Pulso e o Agora com os primeiros usuários
 - Preparando os apps Android para a Play Store
 - Atendendo empresas com sites e sistemas sob medida pela Valtrea
